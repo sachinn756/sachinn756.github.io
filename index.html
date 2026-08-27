@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Faceless YouTube Masterclass registration page">
+<title>Faceless YouTube Masterclass</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Inter,Arial,sans-serif;
+  background:#f4f7fb;
+  color:#172033;
+  line-height:1.5;
+}
+.container{width:min(100% - 28px,760px);margin:auto}
+.card{
+  background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(20,35,60,.10);
+  overflow:hidden;margin:18px auto;
+}
+.hero{
+  padding:30px 22px 24px;
+  text-align:left;
+  background:linear-gradient(145deg,#ffffff,#f7faff);
+}
+.badge{
+  display:inline-block;background:#eaf2ff;color:#1764d6;padding:7px 12px;
+  border-radius:999px;font-size:13px;font-weight:700;margin-bottom:13px;
+}
+h1{font-size:clamp(28px,7vw,46px);line-height:1.12;margin-bottom:13px;color:#101827}
+.hero p{color:#596579;font-size:16px}
+.price{font-size:20px;font-weight:800;margin-top:17px;color:#1764d6}
+.profile{
+  display:flex;gap:13px;align-items:center;margin-top:22px;padding:14px;
+  background:#f7f9fc;border:1px solid #e8edf5;border-radius:14px;
+}
+.avatar{
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1764d6,#7b61ff);color:#fff;font-size:21px;font-weight:800;
+}
+.profile strong{display:block;font-size:16px}
+.profile span{display:block;color:#697586;font-size:13px;margin-top:3px}
+.section{padding:24px 22px}
+.section h2{font-size:23px;margin-bottom:14px;color:#101827}
+.form-grid{display:grid;gap:13px}
+label{font-size:13px;font-weight:700;margin-bottom:5px;display:block}
+input{
+  width:100%;padding:14px;border:1px solid #d8dfeb;border-radius:11px;
+  font-size:16px;outline:none;background:#fff;
+}
+input:focus{border-color:#1764d6;box-shadow:0 0 0 3px rgba(23,100,214,.10)}
+.cta{
+  width:100%;border:0;border-radius:12px;padding:15px 18px;
+  background:#1764d6;color:#fff;font-size:17px;font-weight:800;
+  cursor:pointer;margin-top:5px;box-shadow:0 7px 18px rgba(23,100,214,.22);
+}
+.cta:active{transform:scale(.99)}
+.note{font-size:12px;color:#7a8595;text-align:center;margin-top:10px}
+.banner{
+  min-height:190px;border-radius:14px;
+  background:linear-gradient(135deg,#063b43,#075d69);
+  color:#fff;padding:25px 20px;display:flex;align-items:center;
+}
+.banner small{font-weight:700;letter-spacing:1px}
+.banner h2{color:#fff;font-size:30px;margin:6px 0}
+.banner p{color:#d8f4f5}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.detail{
+  background:#f5f8fc;border:1px solid #e4eaf2;border-radius:13px;padding:14px;
+}
+.detail small{color:#707b8c}.detail strong{display:block;margin-top:3px}
+.learn{list-style:none;display:grid;gap:11px}
+.learn li{display:flex;gap:10px;align-items:flex-start}
+.check{
+  width:22px;height:22px;border-radius:50%;background:#e7f7ed;color:#18854b;
+  display:grid;place-items:center;font-size:13px;font-weight:900;flex:none;margin-top:1px;
+}
+.disclaimer{font-size:12px;color:#727d8e;margin-top:17px;background:#f8fafc;padding:12px;border-radius:10px}
+.faq details{border-bottom:1px solid #e6eaf0;padding:13px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.contact p{color:#657184;margin:7px 0}
+.footer{
+  text-align:center;padding:25px 15px 90px;color:#7a8492;font-size:12px
+}
+.footer a{color:#596579;text-decoration:none;margin:0 7px}
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);padding:10px 14px;border-top:1px solid #e6eaf0;z-index:10;
+}
+.sticky button{margin:0}
+.success{
+  display:none;background:#e9f9ef;color:#176b3c;border:1px solid #bce8cc;
+  padding:13px;border-radius:10px;margin-top:10px;font-size:14px;font-weight:700;
+}
+@media(min-width:700px){
+ .hero,.section{padding-left:35px;padding-right:35px}
+ .form-grid{grid-template-columns:1fr 1fr}
+ .form-grid .full{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+
+<main class="container">
+
+<section class="card hero">
+  <div class="badge">LIVE ONLINE MASTERCLASS</div>
+  <h1>Faceless YouTube Income Masterclass: Build Your Channel Without Showing Your Face</h1>
+  <p>Learn a practical, beginner-friendly process for starting and growing a faceless YouTube channel.</p>
+  <div class="price">Register Now at ₹21 🚀</div>
+
+  <div class="profile">
+    <div class="avatar">YC</div>
+    <div>
+      <strong>Your Creator Name</strong>
+      <span>YouTube Creator • Helping beginners learn content creation</span>
+    </div>
+  </div>
+</section>
+
+<section class="card section" id="register">
+  <h2>Register for the Masterclass</h2>
+  <form id="regForm">
+    <div class="form-grid">
+      <div class="full">
+        <label for="name">Name *</label>
+        <input id="name" name="name" placeholder="Enter your name" required>
+      </div>
+      <div>
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+      </div>
+      <div>
+        <label for="whatsapp">WhatsApp Number *</label>
+        <input id="whatsapp" name="whatsapp" type="tel" placeholder="+91 XXXXX XXXXX" required>
+      </div>
+      <div class="full">
+        <button class="cta" type="submit">Pay ₹21 & Register</button>
+      </div>
+    </div>
+    <div class="note">Your payment will be processed through your selected legitimate payment provider.</div>
+    <div class="success" id="success">Details saved on this page. Now connect the button to your payment link.</div>
+  </form>
+</section>
+
+<section class="card section">
+  <div class="banner">
+    <div>
+      <small>FACeless YOUTUBE MASTERCLASS</small>
+      <h2>Build. Publish. Learn.</h2>
+      <p>Replace this banner with your own promotional image whenever you want.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card section">
+  <h2>Masterclass Timing</h2>
+  <div class="details">
+    <div class="detail"><small>📅 Date</small><strong>29 August</strong></div>
+    <div class="detail"><small>⏰ Time</small><strong>11:00 AM</strong></div>
+  </div>
+</section>
+
+<section class="card section">
+  <h2>In This Masterclass, You’ll Learn</h2>
+  <ul class="learn">
+    <li><span class="check">✓</span><span>How to choose a faceless YouTube niche</span></li>
+    <li><span class="check">✓</span><span>How to plan original video ideas</span></li>
+    <li><span class="check">✓</span><span>How to create videos using AI tools</span></li>
+    <li><span class="check">✓</span><span>How to improve titles, thumbnails and retention</span></li>
+    <li><span class="check">✓</span><span>How YouTube monetization works</span></li>
+    <li><span class="check">✓</span><span>How to build a consistent upload system</span></li>
+    <li><span class="check">✓</span><span>How to analyze YouTube Studio data</span></li>
+  </ul>
+  <div class="disclaimer">Results vary. Earnings are not guaranteed and depend on content quality, audience, consistency and other factors.</div>
+</section>
+
+<section class="card section faq">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>Do I need to show my face?</summary><p>You can learn faceless content strategies without appearing on camera.</p></details>
+  <details><summary>Can beginners join?</summary><p>Yes. The page is designed for beginners as well as creators who want a structured process.</p></details>
+  <details><summary>What tools will be explained?</summary><p>The masterclass can cover commonly used research, editing, scripting and AI-assisted content tools.</p></details>
+  <details><summary>How do I receive the masterclass details?</summary><p>After successful registration, send the confirmation/details through your chosen communication method.</p></details>
+  <details><summary>Is ₹21 refundable?</summary><p>Clearly state your actual refund policy here before accepting payments.</p></details>
+</section>
+
+<section class="card section contact">
+  <h2>Contact Creator</h2>
+  <p>✉️ your@email.com</p>
+  <p>📱 +91 XXXXX XXXXX</p>
+</section>
+
+<footer class="footer">
+  <div>
+    <a href="#">Terms & Conditions</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Refund Policy</a>
+  </div>
+  <p style="margin-top:12px">© 2026 Your Creator Name. All rights reserved.</p>
+</footer>
+
+</main>
+
+<div class="sticky">
+  <div class="container">
+    <button class="cta" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Register Now at ₹21</button>
+  </div>
+</div>
+
+<script>
+const form = document.getElementById('regForm');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const whatsapp = document.getElementById('whatsapp').value.trim();
+
+  if(!name || !email || !whatsapp){
+    alert('Please fill all required fields.');
+    return;
+  }
+
+  // IMPORTANT:
+  // Replace this alert with your legitimate payment-link redirect.
+  // Example:
+  // window.location.href = "YOUR_PAYMENT_LINK";
+
+  document.getElementById('success').style.display = 'block';
+  document.getElementById('success').scrollIntoView({behavior:'smooth', block:'center'});
+});
+</script>
+
+</body>
+</html>
