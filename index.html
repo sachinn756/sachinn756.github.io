@@ -24,7 +24,6 @@
     
     .whatsapp-note { font-size: 11px; color: #666; margin-top: -8px; margin-bottom: 14px; display: flex; align-items: center; gap: 4px; }
     
-    /* Timer Box */
     .timer-box { 
       background: #fff3cd; 
       border: 1px solid #ffeeba; 
@@ -132,7 +131,6 @@
   </div>
 
   <script>
-    // 1 Hour Timer Script
     var totalTime = 60 * 60;
     var timerInterval = setInterval(function() {
       var minutes = Math.floor(totalTime / 60);
@@ -147,7 +145,6 @@
       }
     }, 1000);
 
-    // Redirect to UPI Apps
     document.getElementById('masterclassForm').addEventListener('submit', function(e) {
       e.preventDefault();
       var upiUrl = "intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;end";
