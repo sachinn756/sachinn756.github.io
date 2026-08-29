@@ -11,58 +11,161 @@
     h1 { font-size: 22px; font-weight: 800; line-height: 1.3; color: #111; margin-bottom: 8px; }
     .subhead { font-size: 15px; color: #555; margin-bottom: 20px; font-weight: 600; }
     
+    .profile-card { display: flex; align-items: center; gap: 12px; background: #fff; padding: 12px; border: 1px solid #eee; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
+    .profile-card img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+    .profile-info h4 { font-size: 14px; font-weight: 700; color: #111; }
+    .profile-info p { font-size: 11px; color: #666; line-height: 1.3; }
+    
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #333; }
+    .form-group label span { color: red; }
     .form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; outline: none; }
+    .form-group input:focus { border-color: #2563eb; }
     
-    .payment-box { background: #f0fdf4; border: 1px solid #bbf7d0; padding: 15px; border-radius: 10px; text-align: center; margin-top: 15px; }
-    .payment-box h3 { font-size: 16px; color: #166534; margin-bottom: 10px; }
-    .qr-img { width: 180px; height: 180px; margin: 10px auto; display: block; border-radius: 8px; border: 1px solid #ddd; }
+    .whatsapp-note { font-size: 11px; color: #666; margin-top: -8px; margin-bottom: 14px; display: flex; align-items: center; gap: 4px; }
     
-    .upi-btn { display: block; width: 100%; background: #2563eb; color: white; text-decoration: none; padding: 12px; font-weight: bold; border-radius: 8px; margin-top: 8px; text-align: center; }
-    .upi-btn-gpay { background: #4285F4; }
-    .upi-btn-phonepe { background: #5f259f; }
-    .upi-btn-paytm { background: #00baf2; }
+    /* Countdown Timer Styling */
+    .timer-box { 
+      background: #fff3cd; 
+      border: 1px solid #ffeeba; 
+      color: #856404; 
+      padding: 10px; 
+      border-radius: 8px; 
+      text-align: center; 
+      font-size: 14px; 
+      font-weight: 700; 
+      margin-bottom: 12px; 
+      animation: pulse 1.5s infinite;
+    }
+    .timer-box span { color: #dc3545; font-size: 15px; }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.01); }
+      100% { transform: scale(1); }
+    }
     
-    .upi-id-text { font-size: 13px; font-weight: bold; color: #333; margin-top: 10px; background: #fff; padding: 6px; border-radius: 5px; border: 1px dashed #ccc; }
+    .pay-btn { width: 100%; background-color: #2563eb; color: white; border: none; padding: 15px; font-size: 18px; font-weight: 700; border-radius: 8px; cursor: pointer; text-align: center; }
+    .pay-btn:hover { background-color: #1d4ed8; }
+    .payment-icons { text-align: center; font-size: 12px; color: #777; margin-top: 8px; font-weight: 600; margin-bottom: 20px; }
+    
+    .section-title { font-size: 16px; font-weight: 700; margin-bottom: 12px; color: #111; }
+    .timing-box { font-size: 13px; color: #444; margin-bottom: 20px; line-height: 1.6; }
+    .features-list { list-style: none; margin-bottom: 25px; }
+    .features-list li { font-size: 13px; color: #333; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 8px; line-height: 1.4; }
+    .features-list li::before { content: "✅"; font-size: 12px; margin-top: 1px; }
+    .contact-box { border-top: 1px solid #eee; padding-top: 15px; font-size: 12px; color: #555; }
+    .contact-box p { margin-bottom: 4px; }
+    footer { margin-top: 15px; font-size: 11px; color: #888; text-align: center; display: flex; justify-content: center; gap: 10px; }
   </style>
 </head>
 <body>
 
   <div class="container">
-    <h1>Faceless YouTube Income Masterclass</h1>
+    <h1>Faceless YouTube Income Masterclass: How Beginners Are Making ₹1L—₹5L/Month Without Showing Face</h1>
     <div class="subhead">Register Now @ ₹21 🚀</div>
 
-    <form id="regForm">
-      <div class="form-group">
-        <label>Full Name</label>
-        <input type="text" placeholder="Apna naam likhein" required>
+    <div class="profile-card">
+      <img src="https://via.placeholder.com/50" alt="Creator Profile">
+      <div class="profile-info">
+        <h4>YT Gyan Abhishek</h4>
+        <p>My Internet Pays My Bills | 180K+ YouTube Family | Helping Beginners Build Income Using Faceless Channels</p>
       </div>
-      <div class="form-group">
-        <label>WhatsApp Number</label>
-        <input type="tel" placeholder="Mobile number" pattern="[0-9]{10}" required>
-      </div>
-    </form>
-
-    <div class="payment-box">
-      <h3>Pay ₹21 to Complete Registration</h3>
-      
-      <!-- Live Dynamic QR Code -->
-      <img class="qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=nnsachin9@okicici%26pn=Sachinnn%26am=21%26cu=INR" alt="Pay ₹21 QR">
-      <p style="font-size: 12px; color: #666;">Scan QR with any UPI App (GPay / PhonePe / Paytm)</p>
-
-      <div class="upi-id-text">UPI ID: nnsachin9@okicici</div>
-
-      <p style="margin-top: 15px; font-size: 13px; font-weight: bold;">Ya Direct App se Pay karein:</p>
-      
-      <a href="intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;package=com.google.android.apps.nfc.phone;end" class="upi-btn upi-btn-gpay">Pay via Google Pay</a>
-      
-      <a href="intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;package=com.phonepe.app;end" class="upi-btn upi-btn-phonepe">Pay via PhonePe</a>
-      
-      <a href="intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;package=net.one97.paytm;end" class="upi-btn upi-btn-paytm">Pay via Paytm</a>
     </div>
 
+    <form id="masterclassForm">
+      <div class="form-group">
+        <label>Name <span>*</span></label>
+        <input type="text" placeholder="Apna pura naam likhein" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email <span>*</span></label>
+        <input type="email" placeholder="Apna email ID likhein" required>
+      </div>
+
+      <div class="form-group">
+        <label>WhatsApp Number <span>*</span></label>
+        <input type="tel" value="7017030109" placeholder="7017030109" pattern="[0-9]{10}" required>
+      </div>
+      <div class="whatsapp-note">You will get updates on your WhatsApp</div>
+
+      <!-- Live 1 Hour Countdown Timer -->
+      <div class="timer-box">
+        ⏳ Offer ends in: <span id="countdown">59m 59s</span><br>
+        <small style="font-weight: normal; color: #555;">Price increases to <strong>₹2,100</strong> after timer expires!</small>
+      </div>
+
+      <button type="submit" class="pay-btn">Register Now at ₹21</button>
+      <div class="payment-icons">Google Pay • PhonePe • Paytm • BHIM</div>
+    </form>
+
+    <div style="background:#0a3d31; color:white; padding:20px; border-radius:10px; text-align:center; margin:20px 0;">
+      <h3 style="color:#facc15; font-size:18px;">FACELESS USA CHANNEL</h3>
+      <p style="font-size:14px; margin:5px 0;">बनाने से लेकर, पैसा आने तक का</p>
+      <h2 style="font-size:22px; color:white;">FULL PROCESS</h2>
+      <p style="margin-top:10px; font-size:13px;">90 Min LIVE WEBINAR</p>
+      <p style="font-size:18px; font-weight:bold; color:#facc15;">₹4,999 / ₹21 /-</p>
+    </div>
+
+    <div class="section-title">Masterclass Timings:</div>
+    <div class="timing-box">
+      📅 29th August (Saturday)<br>
+      ⏰ 11 AM
+    </div>
+
+    <div class="section-title">In This Masterclass, I'll Show You the Exact Roadmap to Build & Monetize a Faceless YouTube Channel</div>
+    
+    <ul class="features-list">
+      <li>How to build a faceless YouTube channel (no camera, no face, no voice)</li>
+      <li>How to find high-paying USA niches (where 1000 views = more money)</li>
+      <li>How to create videos in minutes using simple AI tools</li>
+      <li>How to get views even if your channel is new</li>
+      <li>Complete monetization system (Adsense + extra income sources)</li>
+      <li>Real case studies of videos earning ₹60K-₹2L+</li>
+      <li>Automation system to upload content consistently</li>
+      <li>Live demo: channel setup & video creation</li>
+      <li>Live Q&A to clear all your doubts</li>
+    </ul>
+
+    <div class="contact-box">
+      <p><strong>Contact Creator</strong></p>
+      <p>📧 contactytgyan@gmail.com</p>
+      <p>📞 7017030109</p>
+    </div>
+
+    <footer>
+      <span>Terms & Conditions</span> • <span>Privacy Policy</span> • <span>Refund Policy</span>
+    </footer>
   </div>
+
+  <script>
+    // 1 Hour Live Timer Logic
+    var totalTime = 60 * 60; // 3600 seconds
+    
+    var timerInterval = setInterval(function() {
+      var minutes = Math.floor(totalTime / 60);
+      var seconds = totalTime % 60;
+      
+      if (seconds < 10) seconds = "0" + seconds;
+      
+      document.getElementById("countdown").innerHTML = minutes + "m " + seconds + "s";
+      
+      if (totalTime <= 0) {
+        clearInterval(timerInterval);
+        document.getElementById("countdown").innerHTML = "EXPIRED";
+      } else {
+        totalTime--;
+      }
+    }, 1000);
+
+    // Form Submit Event
+    document.getElementById('masterclassForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var upiUrl = "intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;end";
+      window.location.href = upiUrl;
+    });
+  </script>
 
 </body>
 </html>
