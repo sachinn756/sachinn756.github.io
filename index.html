@@ -3,81 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Masterclass Registration - ₹21</title>
+  <title>Faceless YouTube Income Masterclass</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f4f4f9;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-    }
-    .registration-card {
-      background: #ffffff;
-      padding: 30px;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-      max-width: 400px;
-      width: 100%;
-    }
-    .form-group {
-      margin-bottom: 15px;
-    }
-    .form-group label {
-      display: block;
-      margin-bottom: 5px;
-      font-weight: bold;
-    }
-    .form-group input {
-      width: 100%;
-      padding: 10px;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-      box-sizing: border-box;
-    }
-    .pay-btn {
-      width: 100%;
-      background-color: #28a745;
-      color: white;
-      border: none;
-      padding: 12px;
-      font-size: 16px;
-      border-radius: 5px;
-      cursor: pointer;
-      font-weight: bold;
-    }
-    .pay-btn:hover {
-      background-color: #218838;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background-color: #f7f9fc; color: #1a1a1a; display: flex; justify-content: center; padding: 15px; }
+    .container { background: #ffffff; max-width: 480px; width: 100%; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+    h1 { font-size: 22px; font-weight: 800; line-height: 1.3; color: #111; margin-bottom: 8px; }
+    .subhead { font-size: 15px; color: #555; margin-bottom: 20px; font-weight: 600; }
+    
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #333; }
+    .form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; outline: none; }
+    
+    .payment-box { background: #f0fdf4; border: 1px solid #bbf7d0; padding: 15px; border-radius: 10px; text-align: center; margin-top: 15px; }
+    .payment-box h3 { font-size: 16px; color: #166534; margin-bottom: 10px; }
+    .qr-img { width: 180px; height: 180px; margin: 10px auto; display: block; border-radius: 8px; border: 1px solid #ddd; }
+    
+    .upi-btn { display: block; width: 100%; background: #2563eb; color: white; text-decoration: none; padding: 12px; font-weight: bold; border-radius: 8px; margin-top: 8px; text-align: center; }
+    .upi-btn-gpay { background: #4285F4; }
+    .upi-btn-phonepe { background: #5f259f; }
+    .upi-btn-paytm { background: #00baf2; }
+    
+    .upi-id-text { font-size: 13px; font-weight: bold; color: #333; margin-top: 10px; background: #fff; padding: 6px; border-radius: 5px; border: 1px dashed #ccc; }
   </style>
 </head>
 <body>
 
-  <div class="registration-card">
-    <h2>Register for ₹21 Masterclass</h2>
+  <div class="container">
+    <h1>Faceless YouTube Income Masterclass</h1>
+    <div class="subhead">Register Now @ ₹21 🚀</div>
 
-    <form action="upi://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR" method="GET">
-
+    <form id="regForm">
       <div class="form-group">
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" placeholder="Apna pura naam likhein" required>
+        <label>Full Name</label>
+        <input type="text" placeholder="Apna naam likhein" required>
       </div>
-
       <div class="form-group">
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="email" placeholder="Apna email ID likhein" required>
+        <label>WhatsApp Number</label>
+        <input type="tel" placeholder="Mobile number" pattern="[0-9]{10}" required>
       </div>
-
-      <div class="form-group">
-        <label for="phone">WhatsApp Number</label>
-        <input type="tel" id="phone" name="phone" placeholder="Apna WhatsApp number likhein" pattern="[0-9]{10}" required>
-      </div>
-
-      <button type="submit" class="pay-btn">Pay ₹21 & Register</button>
-
     </form>
+
+    <div class="payment-box">
+      <h3>Pay ₹21 to Complete Registration</h3>
+      
+      <!-- Live Dynamic QR Code -->
+      <img class="qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=nnsachin9@okicici%26pn=Sachinnn%26am=21%26cu=INR" alt="Pay ₹21 QR">
+      <p style="font-size: 12px; color: #666;">Scan QR with any UPI App (GPay / PhonePe / Paytm)</p>
+
+      <div class="upi-id-text">UPI ID: nnsachin9@okicici</div>
+
+      <p style="margin-top: 15px; font-size: 13px; font-weight: bold;">Ya Direct App se Pay karein:</p>
+      
+      <a href="intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;package=com.google.android.apps.nfc.phone;end" class="upi-btn upi-btn-gpay">Pay via Google Pay</a>
+      
+      <a href="intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;package=com.phonepe.app;end" class="upi-btn upi-btn-phonepe">Pay via PhonePe</a>
+      
+      <a href="intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;package=net.one97.paytm;end" class="upi-btn upi-btn-paytm">Pay via Paytm</a>
+    </div>
+
   </div>
 
 </body>
