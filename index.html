@@ -24,7 +24,7 @@
     
     .whatsapp-note { font-size: 11px; color: #666; margin-top: -8px; margin-bottom: 14px; display: flex; align-items: center; gap: 4px; }
     
-    /* Countdown Timer Styling */
+    /* Timer Box */
     .timer-box { 
       background: #fff3cd; 
       border: 1px solid #ffeeba; 
@@ -34,16 +34,9 @@
       text-align: center; 
       font-size: 14px; 
       font-weight: 700; 
-      margin-bottom: 12px; 
-      animation: pulse 1.5s infinite;
+      margin-bottom: 12px;
     }
-    .timer-box span { color: #dc3545; font-size: 15px; }
-
-    @keyframes pulse {
-      0% { transform: scale(1); }
-      50% { transform: scale(1.01); }
-      100% { transform: scale(1); }
-    }
+    .timer-box span { color: #dc3545; font-size: 16px; font-weight: bold; }
     
     .pay-btn { width: 100%; background-color: #2563eb; color: white; border: none; padding: 15px; font-size: 18px; font-weight: 700; border-radius: 8px; cursor: pointer; text-align: center; }
     .pay-btn:hover { background-color: #1d4ed8; }
@@ -90,7 +83,6 @@
       </div>
       <div class="whatsapp-note">You will get updates on your WhatsApp</div>
 
-      <!-- Live 1 Hour Countdown Timer -->
       <div class="timer-box">
         ⏳ Offer ends in: <span id="countdown">59m 59s</span><br>
         <small style="font-weight: normal; color: #555;">Price increases to <strong>₹2,100</strong> after timer expires!</small>
@@ -140,17 +132,13 @@
   </div>
 
   <script>
-    // 1 Hour Live Timer Logic
-    var totalTime = 60 * 60; // 3600 seconds
-    
+    // 1 Hour Timer Script
+    var totalTime = 60 * 60;
     var timerInterval = setInterval(function() {
       var minutes = Math.floor(totalTime / 60);
       var seconds = totalTime % 60;
-      
       if (seconds < 10) seconds = "0" + seconds;
-      
       document.getElementById("countdown").innerHTML = minutes + "m " + seconds + "s";
-      
       if (totalTime <= 0) {
         clearInterval(timerInterval);
         document.getElementById("countdown").innerHTML = "EXPIRED";
@@ -159,7 +147,7 @@
       }
     }, 1000);
 
-    // Form Submit Event
+    // Redirect to UPI Apps
     document.getElementById('masterclassForm').addEventListener('submit', function(e) {
       e.preventDefault();
       var upiUrl = "intent://pay?pa=nnsachin9@okicici&pn=Sachinnn&am=21&cu=INR#Intent;scheme=upi;end";
