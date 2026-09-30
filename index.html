@@ -1,21 +1,10 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <title>Redirecting to Payment...</title>
-    <script>
-        window.onload = function() {
-            // Page load hote hi UPI app khul jayega
-            window.location.href = "upi://pay?pa=7017030109@ybl&pn=Sachin&cu=INR";
-        };
-    </script>
-</head>
-<body style="font-family: sans-serif; text-align: center; padding-top: 50px;">
-    <h2>Opening Payment App...</h2>
-    <p>Agar app auto-open na ho, toh neeche click karein:</p>
+<script>
+  document.getElementById('masterclassForm').addEventListener('submit', function(e) {
+    e.preventDefault();
     
-    <a href="upi://pay?pa=7017030109@ybl&pn=Sachin&cu=INR" style="font-size: 20px; font-weight: bold; color: green;">
-        Click Here to Pay
-    </a>
-</body>
-</html>
+    // Direct ₹1 pay karne ka URL
+    var upiUrl = "upi://pay?pa=7017030109@ybl&pn=Sachin&am=1&cu=INR";
+    
+    window.location.href = upiUrl;
+  });
+</script>
